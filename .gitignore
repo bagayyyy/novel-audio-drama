@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+input/
+output/
+assets/
+voice-samples/
+*.zip
+.cache/
+*.before-*.json
+*.log
+nohup.out

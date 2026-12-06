@@ -1,0 +1,9 @@
+{
+  "name": "novel-audio-drama",
+  "version": "1.0.0",
+  "description": "把小说原文做成中文广播剧：通读建档、逐集改写剧本、声线确认、合成配音与混音",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": { "start": "node drama.mjs" }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "title": "雨夜末班车",
+  "cast": {
+    "narrator": { "name": "旁白", "profile": "narrator", "voice_id": "male-qn-jingying", "speed": 0.96 },
+    "aya": { "name": "绫", "profile": "young_female", "voice_id": "female-shaonv" },
+    "ren": { "name": "莲", "profile": "young_male", "voice_id": "male-qn-qingse" }
+  },
+  "scenes": [
+    {
+      "title": "站台上的灯",
+      "continuity": "绫和莲在雨夜等到了末班车。",
+      "ambience": "rain",
+      "events": [
+        { "type": "line", "speaker": "narrator", "text": "夜里十点，雨还没停。站台只亮着一盏灯。", "emotion": "calm", "gap_ms": 650 },
+        { "type": "effect", "id": "steps", "gap_ms": 130 },
+        { "type": "line", "speaker": "aya", "text": "等等！你听见了吗？是谁在后面？", "emotion": "fearful", "gap_ms": 340 },
+        { "type": "line", "speaker": "ren", "text": "那是车灯？末班车居然还没走！", "emotion": "surprised", "gap_ms": 370 },
+        { "type": "line", "speaker": "aya", "text": "太好了！快跑，我们赶得上！", "emotion": "happy", "gap_ms": 650 }
+      ]
+    }
+  ]
+}

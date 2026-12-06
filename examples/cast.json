@@ -1,0 +1,5 @@
+{
+  "narrator": { "name": "旁白", "profile": "narrator", "voice_id": "Chinese (Mandarin)_Reliable_Executive", "speed": 0.92, "pitch": -1, "delivery": "平淡" },
+  "aya": { "name": "绫", "profile": "young_female", "voice_id": "female-shaonv", "speed": 0.98, "delivery": "轻快" },
+  "ren": { "name": "莲", "profile": "young_male", "voice_id": "male-qn-qingse", "speed": 0.96, "delivery": "温和" }
+}
